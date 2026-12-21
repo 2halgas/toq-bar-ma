@@ -1,108 +1,144 @@
 {
   "source": "azhk",
-  "title": "город Алматы с 14.12.2026 года по 18.12.2026 года",
-  "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-  "weekStart": "2026-12-14",
-  "weekEnd": "2026-12-18",
-  "updatedAt": "2026-12-13T18:58:31.499Z",
+  "title": "город Алматы с 21.12.2026 года по 25.12.2026 года",
+  "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+  "weekStart": "2026-12-21",
+  "weekEnd": "2026-12-25",
+  "updatedAt": "2026-12-21T04:08:26.601Z",
   "outages": [
     {
-      "id": "c1e47b602630",
+      "id": "4b1d6cfb83ca",
       "res": 1,
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "timeFrom": "09:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4 кВ ТП-1310 выход \"Юг\"",
+      "dispatchName": "ВЛ-0,4 кВ ТП-1318 выход\"Юг\"",
       "substations": [
-        "ТП-1310"
+        "ТП-1318"
       ],
       "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
-      "place": "мкр. Айгерим-1 ул. Алматинская; ул. Набережная; ул. Наби; С.Ашимова",
-      "placeNormalized": "мкр айгерим 1 ул алматинская; ул набережная; ул наби; с ашимова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
+      "place": "жилые дома (частный сектор) м-н Шанырак-1 ул. 20 Маусым 1-31; Акжол 18в; Бостандык 1/1; Жана талап 4-17; Кайнар 1-21; Майра 2-89; Утемисулы 2-65а",
+      "placeNormalized": "жилые дома (частный сектор) мкр шанырак 1 ул 20 маусым 1 31; акжол 18в; бостандык 1/1; жана талап 4 17; кайнар 1 21; майра 2 89; утемисулы 2 65а",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "b1c9e30b511e",
+      "id": "dcfe5a543018",
       "res": 1,
-      "date": "2026-12-14",
+      "date": "2026-12-21",
       "timeFrom": "09:00",
       "timeTo": "17:00",
-      "dispatchName": "РУ-10кВ ТП-1859 с-2 ремонт ВНА",
+      "dispatchName": "РУ-10/0,4 кВ ТП-1334 допуск ТМ",
       "substations": [
-        "ТП-1859"
+        "ТП-1334"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "КГУ \"ОШ № 14\" Упр. обр. г.Алматы - ул.Усть-Каменогорская, д.1; КГКП \"Ясли-сад №130\" - ул.Усть-Каменогорская,1/1; жилые дома (частный сектор) ул. Усть-Каменогорская 4-18",
-      "placeNormalized": "кгу ош № 14 упр обр г алматы ул усть каменогорская, д 1; кгкп ясли сад №130 ул усть каменогорская,1/1; жилые дома (частный сектор) ул усть каменогорская 4 18",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "жилые дома (частный сектор): м-н Айгерим-2, ул. Акатаева 1-7; Кожаханова 1-84; Алмерек Абыз 1-30; Балбулак 6-26; Бугыты 4-34; Жаутикова 8-18; Мамытова 1-9; Сапиева 1-47; Текес 1-101; Каракоз",
+      "placeNormalized": "жилые дома (частный сектор): мкр айгерим 2, ул акатаева 1 7; кожаханова 1 84; алмерек абыз 1 30; балбулак 6 26; бугыты 4 34; жаутикова 8 18; мамытова 1 9; сапиева 1 47; текес 1 101; каракоз",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "2b024ce641bf",
+      "id": "65ba1098b4b1",
       "res": 1,
-      "date": "2026-12-15",
+      "date": "2026-12-21",
       "timeFrom": "09:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4 кВ ТП-1310 выход \"Север\"",
+      "dispatchName": "РУ-10/0,4 кВ ТП-1335 допуск ТМ",
       "substations": [
-        "ТП-1310"
-      ],
-      "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
-      "place": "мкр. Айгерим-1 ул. Алматинская; ул. Набережная; ул. Наби; С.Ашимова",
-      "placeNormalized": "мкр айгерим 1 ул алматинская; ул набережная; ул наби; с ашимова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "a09ef8bbe07e",
-      "res": 1,
-      "date": "2026-12-15",
-      "timeFrom": "09:00",
-      "timeTo": "17:00",
-      "dispatchName": "РУ-10кВ ТП-1724",
-      "substations": [
-        "ТП-1724"
+        "ТП-1335"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "жилые дома (частный сектор): мкр. Шанырак-1 ул. Актума 1-41; ул. Байторы 1-64; ул. Коркыт 35-68; ул. Улпан 1-57",
-      "placeNormalized": "жилые дома (частный сектор): мкр шанырак 1 ул актума 1 41; ул байторы 1 64; ул коркыт 35 68; ул улпан 1 57",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "мкр. Айгерим-1 ул. Алмерек Абыз 21/48, 23/49; Еркиндик 25-67; Туймебаева 4-50",
+      "placeNormalized": "мкр айгерим 1 ул алмерек абыз 21/48, 23/49; еркиндик 25 67; туймебаева 4 50",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "0618c6ded1d3",
+      "id": "e36aab320ba9",
       "res": 1,
-      "date": "2026-12-17",
+      "date": "2026-12-21",
       "timeFrom": "09:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4 кВ ТП-1310 выход \"Юг\"",
+      "dispatchName": "РУ-0,4 кВ ТП-1567",
       "substations": [
-        "ТП-1310"
+        "ТП-1567"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "[ИП] - пр.Рыскулова, д.43/1; КХ \" [частное лицо]\" - пр.Рыскулова, д.57А",
+      "placeNormalized": "пр рыскулова, д 43/1; кх пр рыскулова, д 57а",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "e12bc5fb350e",
+      "res": 1,
+      "date": "2026-12-22",
+      "timeFrom": "09:00",
+      "timeTo": "17:00",
+      "dispatchName": "ВЛ-0,4 кВ ТП-1318 выход\"Юг\"",
+      "substations": [
+        "ТП-1318"
       ],
       "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
-      "place": "мкр. Айгерим-1 ул. Алматинская; ул. Набережная; ул. Наби; С.Ашимова",
-      "placeNormalized": "мкр айгерим 1 ул алматинская; ул набережная; ул наби; с ашимова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
+      "place": "жилые дома (частный сектор) м-н Шанырак-1 ул. 20 Маусым 1-31; Акжол 18в; Бостандык 1/1; Жана талап 4-17; Кайнар 1-21; Майра 2-89; Утемисулы 2-65а",
+      "placeNormalized": "жилые дома (частный сектор) мкр шанырак 1 ул 20 маусым 1 31; акжол 18в; бостандык 1/1; жана талап 4 17; кайнар 1 21; майра 2 89; утемисулы 2 65а",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "a34ecb6154b3",
+      "id": "0a78fa59535d",
       "res": 1,
-      "date": "2026-12-17",
+      "date": "2026-12-22",
       "timeFrom": "09:00",
       "timeTo": "17:00",
-      "dispatchName": "РУ-0,4кВ ТП-1596",
+      "dispatchName": "РУ-10/0,4 кВ ТП-1337 допуск ТМ",
+      "substations": [
+        "ТП-1337"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "мкр. Айгерим-1 ул. Бенберина, Еркиндик , Мамытова, Жана гасыр,Акатаева.",
+      "placeNormalized": "мкр айгерим 1 ул бенберина, еркиндик, мамытова, жана гасыр,акатаева",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "9a11575ef90c",
+      "res": 1,
+      "date": "2026-12-22",
+      "timeFrom": "09:00",
+      "timeTo": "17:00",
+      "dispatchName": "РУ-10/0,4 кВ ТП-1338 допуск ТМ",
+      "substations": [
+        "ТП-1338"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "жилые дома (частный сектор) м-н Айгерим-1 ул. Алтынсарина 3-45; ул. Бокина 1-55; м-н Айгерим-2 ул. Мамытова 110-167а; ул. Уркер 1-8",
+      "placeNormalized": "жилые дома (частный сектор) мкр айгерим 1 ул алтынсарина 3 45; ул бокина 1 55; мкр айгерим 2 ул мамытова 110 167а; ул уркер 1 8",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "e7f522bcb1fb",
+      "res": 1,
+      "date": "2026-12-22",
+      "timeFrom": "09:00",
+      "timeTo": "17:00",
+      "dispatchName": "РУ-0,4 кВ ТП-1596",
       "substations": [
         "ТП-1596"
       ],
@@ -110,158 +146,230 @@
       "repairTypeRaw": "устранение дефектов",
       "place": "РДТ \"Алматытелеком\" ф-л АО \"Казахтелеком\" - ул.Макаренко, д.66; [ИП] - ул.Мурманская, д.54; ПК \"АЯН и Ш\" - ул.Макаренко, д.64; [ИП] - ул.Макаренко, д.60; многоэтажные ж/дома - пр. Рыскулова 54, 56, 58, 60; ул. Макаренко 58, 62, 66",
       "placeNormalized": "рдт алматытелеком ф л ао казахтелеком ул макаренко, д 66; ул мурманская, д 54; пк аян и ш ул макаренко, д 64; ул макаренко, д 60; многоэтажные ж/дома пр рыскулова 54, 56, 58, 60; ул макаренко 58, 62, 66",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "0bab1b8ad841",
-      "res": 2,
-      "date": "2026-12-14",
-      "timeFrom": "08:00",
+      "id": "044d0843d274",
+      "res": 1,
+      "date": "2026-12-24",
+      "timeFrom": "09:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4 кВ ТП-2134",
+      "dispatchName": "ВЛ-0,4 кВ ТП-1318 выход\"Запад\"",
       "substations": [
-        "ТП-2134"
+        "ТП-1318"
+      ],
+      "repairType": "contractor_works",
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
+      "place": "жилые дома (частный сектор) м-н Шанырак-1 ул. 20 Маусым 1-31; Акжол 18в; Бостандык 1/1; Жана талап 4-17; Кайнар 1-21; Майра 2-89; Утемисулы 2-65а",
+      "placeNormalized": "жилые дома (частный сектор) мкр шанырак 1 ул 20 маусым 1 31; акжол 18в; бостандык 1/1; жана талап 4 17; кайнар 1 21; майра 2 89; утемисулы 2 65а",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "9d1e571f2524",
+      "res": 1,
+      "date": "2026-12-24",
+      "timeFrom": "09:00",
+      "timeTo": "17:00",
+      "dispatchName": "РУ-0,4 кВ ТП-1178",
+      "substations": [
+        "ТП-1178"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "Шевченко, Муканова, Джамбула, Байзакова",
-      "placeNormalized": "шевченко, муканова, джамбула, байзакова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "ПКСК \"Семиречье\",ТОО \"Алматинские тепловые сети, [ИП],ТОО \"Алматылифт\", ТОО \"ГрадПроект - А\", ТОО \"Eco Almaty\", ул. Панфилова д.101-103-109, ул. Гоголя д.87 А,Б",
+      "placeNormalized": "пкск семиречье,тоо алматинские тепловые сети,,тоо алматылифт, тоо градпроект а, тоо eco almaty, ул панфилова д 101 103 109, ул гоголя д 87 а,б",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "894734168ac7",
-      "res": 2,
-      "date": "2026-12-14",
-      "timeFrom": "08:00",
+      "id": "580dc70406f3",
+      "res": 1,
+      "date": "2026-12-24",
+      "timeFrom": "09:00",
       "timeTo": "17:00",
-      "dispatchName": "ТП-2357",
+      "dispatchName": "РУ-10/0,4 кВ ТП-1327 допуск ТМ",
       "substations": [
-        "ТП-2357"
+        "ТП-1327"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "Кабанбай батыра, Желтоксан, Карасай батыра, Наурызбай батыра",
-      "placeNormalized": "кабанбай батыра, желтоксан, карасай батыра, наурызбай батыра",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "м-н Айгерим-2 пер. Акатаева 2/16, 2/20; ул. Балбулак 25; Бугыты 13, 17, 25 м-н Кок-Кайнар. Пер. Жангельдина 11-64; ул. Жангельдина 4-68",
+      "placeNormalized": "мкр айгерим 2 пер акатаева 2/16, 2/20; ул балбулак 25; бугыты 13, 17, 25 мкр кок кайнар пер жангельдина 11 64; ул жангельдина 4 68",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "46e822b6df56",
-      "res": 2,
-      "date": "2026-12-14",
-      "timeFrom": "08:00",
+      "id": "e66d940d89fa",
+      "res": 1,
+      "date": "2026-12-25",
+      "timeFrom": "09:00",
       "timeTo": "17:00",
-      "dispatchName": "ТП-2045",
+      "dispatchName": "ВЛ-0,4 кВ ТП-1318 выход\"Запад\"",
       "substations": [
-        "ТП-2045"
+        "ТП-1318"
+      ],
+      "repairType": "contractor_works",
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
+      "place": "жилые дома (частный сектор) м-н Шанырак-1 ул. 20 Маусым 1-31; Акжол 18в; Бостандык 1/1; Жана талап 4-17; Кайнар 1-21; Майра 2-89; Утемисулы 2-65а",
+      "placeNormalized": "жилые дома (частный сектор) мкр шанырак 1 ул 20 маусым 1 31; акжол 18в; бостандык 1/1; жана талап 4 17; кайнар 1 21; майра 2 89; утемисулы 2 65а",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "5d1d69ace1e4",
+      "res": 1,
+      "date": "2026-12-25",
+      "timeFrom": "09:00",
+      "timeTo": "17:00",
+      "dispatchName": "РУ-10 кВ ТП-1372с-2",
+      "substations": [
+        "ТП-1372"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "Кабанбай батыра, Фурманова, Карасай батыра, Панфилова",
-      "placeNormalized": "кабанбай батыра, фурманова, карасай батыра, панфилова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "ГКП на ПХВ \"Алматы Су\" УЭиКХ г.Алматы, Алмалинский уч-к - ул.Казакова, д.10; КГУ \"ОШ № 66\" Управления образования города Алматы -ул.Казакова, д.6; [ИП] -ул.Боткина, д.20/12.",
+      "placeNormalized": "гкп на пхв алматы су уэикх г алматы, алмалинский уч к ул казакова, д 10; кгу ош № 66 управления образования города алматы ул казакова, д 6; ул боткина, д 20/12",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "179d3b798cd8",
-      "res": 2,
-      "date": "2026-12-14",
-      "timeFrom": "08:00",
+      "id": "4734c7a718cd",
+      "res": 1,
+      "date": "2026-12-25",
+      "timeFrom": "09:00",
       "timeTo": "17:00",
-      "dispatchName": "ТП-2005",
+      "dispatchName": "РУ-10 кВ ТП-1155 допуск ТМ",
       "substations": [
-        "ТП-2005"
+        "ТП-1155"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "Богенбай батыра, Байтурсынова, Толе би, Досмухамедова",
-      "placeNormalized": "богенбай батыра, байтурсынова, толе би, досмухамедова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "ЖК Lifetown ул.Торекулова 91",
+      "placeNormalized": "жк lifetown ул торекулова 91",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "dfb7ff97e32a",
-      "res": 2,
-      "date": "2026-12-15",
-      "timeFrom": "08:00",
+      "id": "5ff23165a492",
+      "res": 1,
+      "date": "2026-12-25",
+      "timeFrom": "09:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4 кВ ТП-2156",
+      "dispatchName": "РУ-10 кВ ТП-1166 допуск ТМ",
       "substations": [
-        "ТП-2156"
+        "ТП-1166"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "Джандосова, Ауэзова, Сатпаева, Клочкова",
-      "placeNormalized": "джандосова, ауэзова, сатпаева, клочкова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "ЖК Almatym ул.Торекулова 95",
+      "placeNormalized": "жк almatym ул торекулова 95",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "22c7d0267a48",
-      "res": 2,
-      "date": "2026-12-15",
-      "timeFrom": "08:00",
+      "id": "378d38000e18",
+      "res": 1,
+      "date": "2026-12-25",
+      "timeFrom": "09:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4 кВ ТП-2723",
+      "dispatchName": "РУ-10кВ ТП-1868",
       "substations": [
-        "ТП-2723"
+        "ТП-1868"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "Кабанбай батыра, Исаева, Карасай батыра, Нурмакова",
-      "placeNormalized": "кабанбай батыра, исаева, карасай батыра, нурмакова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "мкр.Шуакты ул.Айша-Биби",
+      "placeNormalized": "мкр шуакты ул айша биби",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "aa961f991774",
+      "id": "46b9eab6ea91",
       "res": 2,
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ТП-2181",
+      "dispatchName": "ВЛ-0,4 кВ ТП-2411",
       "substations": [
-        "ТП-2181"
+        "ТП-2411"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "Джамбула, Абылай хана, Кабанбай батыра, Желтоксан",
-      "placeNormalized": "джамбула, абылай хана, кабанбай батыра, желтоксан",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "Толе би, Даргомыжского, Дуйсенова, Карьерная",
+      "placeNormalized": "толе би, даргомыжского, дуйсенова, карьерная",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "0ce780f73149",
+      "id": "cac058d91ec3",
       "res": 2,
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ТП-2384",
+      "dispatchName": "КЛ-6 кВ РП-7 с.1- ТП-2087 с.1",
       "substations": [
-        "ТП-2384"
+        "ТП-2087"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "Кулымбетова, Жемчужная, Карасай батыра, Тлендиева",
-      "placeNormalized": "кулымбетова, жемчужная, карасай батыра, тлендиева",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "ул.Желтоксан 146 -ул.Жамбыла - Шевченко, Панфилова, Джамбула, Байсеитовой",
+      "placeNormalized": "ул желтоксан 146 ул жамбыла шевченко, панфилова, джамбула, байсеитовой",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "a33470d21b07",
+      "id": "4babe6e979ea",
       "res": 2,
-      "date": "2026-12-15",
+      "date": "2026-12-22",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ВЛ-0,4 кВ ТП-2025",
+      "substations": [
+        "ТП-2025"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "Богенбай батыра, Абылай хана, Толе би, Желтоксан",
+      "placeNormalized": "богенбай батыра, абылай хана, толе би, желтоксан",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "e7c61dd6273d",
+      "res": 2,
+      "date": "2026-12-22",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ТП-2017",
+      "substations": [
+        "ТП-2017"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "Толе би, Сейфуллина, Казыбек би, Амангельды",
+      "placeNormalized": "толе би, сейфуллина, казыбек би, амангельды",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "dcb427559877",
+      "res": 2,
+      "date": "2026-12-22",
       "timeFrom": "08:00",
       "timeTo": "17:00",
       "dispatchName": "ТП-2518",
@@ -272,68 +380,14 @@
       "repairTypeRaw": "устранение дефектов",
       "place": "ул.Мирзояна, д.109/1, сев. пр.Абая, вост ул.Манаса",
       "placeNormalized": "ул мирзояна, д 109/1, сев пр абая, вост ул манаса",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "a3fd079f3c07",
+      "id": "f5e46eb3a193",
       "res": 2,
-      "date": "2026-12-17",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4 кВ ТП-2294",
-      "substations": [
-        "ТП-2294"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "Айтеке би, Мирзояна, Гоголя, Исаева",
-      "placeNormalized": "айтеке би, мирзояна, гоголя, исаева",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "0337acf8e2b8",
-      "res": 2,
-      "date": "2026-12-17",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-2023",
-      "substations": [
-        "ТП-2023"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "Карасай батыра, Наурызбай батыра, Богенбай батыра, Мауленова",
-      "placeNormalized": "карасай батыра, наурызбай батыра, богенбай батыра, мауленова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "90ad118297ca",
-      "res": 2,
-      "date": "2026-12-17",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-2409",
-      "substations": [
-        "ТП-2409"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "Есенжанова, Жемчужная, Шакарима, Тлендиева",
-      "placeNormalized": "есенжанова, жемчужная, шакарима, тлендиева",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "34f156105e7a",
-      "res": 2,
-      "date": "2026-12-17",
+      "date": "2026-12-22",
       "timeFrom": "08:00",
       "timeTo": "17:00",
       "dispatchName": "ТП-2541",
@@ -344,14 +398,140 @@
       "repairTypeRaw": "устранение дефектов",
       "place": "юж ул.Кабанбай б, зап ул.Байзакова",
       "placeNormalized": "юж ул кабанбай б, зап ул байзакова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "6d28fae1cc10",
+      "id": "68e245cea48e",
       "res": 2,
-      "date": "2026-12-18",
+      "date": "2026-12-24",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "КЛ-6 кВ РП-9 с.2-ТП-2050 с.1",
+      "substations": [
+        "ТП-2050"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "Шевченко, Панфилова, Джамбула, Байсеитовой, , Джамбула, Байсеитовой, Кабанбай батыра, Фурманова",
+      "placeNormalized": "шевченко, панфилова, джамбула, байсеитовой,, джамбула, байсеитовой, кабанбай батыра, фурманова",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "a3e49766d9cd",
+      "res": 2,
+      "date": "2026-12-24",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ВЛ-0,4 кВ ТП-2156",
+      "substations": [
+        "ТП-2156"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "Джандосова, Ауэзова, Сатпаева, Клочкова",
+      "placeNormalized": "джандосова, ауэзова, сатпаева, клочкова",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "07b65150ccef",
+      "res": 2,
+      "date": "2026-12-23",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ВЛ-0,4 кВ ТП-2408",
+      "substations": [
+        "ТП-2408"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "Кулымбетова, Варламова, Карасай батыра, Карьерная",
+      "placeNormalized": "кулымбетова, варламова, карасай батыра, карьерная",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "f01930a6e26d",
+      "res": 2,
+      "date": "2026-12-24",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ТП-2074",
+      "substations": [
+        "ТП-2074"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "Территория АРЭК, Дуйсенова, Механическая, Райымбека, Розыбакиева",
+      "placeNormalized": "территория арэк, дуйсенова, механическая, райымбека, розыбакиева",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "0ce6a82165ac",
+      "res": 2,
+      "date": "2026-12-24",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ТП-2005",
+      "substations": [
+        "ТП-2005"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "Богенбай батыра, Байтурсынова, Толе би, Досмухамедова",
+      "placeNormalized": "богенбай батыра, байтурсынова, толе би, досмухамедова",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "1e6712deb2f3",
+      "res": 2,
+      "date": "2026-12-24",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ТП-2520",
+      "substations": [
+        "ТП-2520"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "Курмангазы, Амангельды, Шевченко, Масанчи",
+      "placeNormalized": "курмангазы, амангельды, шевченко, масанчи",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "7be8fb2c36b5",
+      "res": 2,
+      "date": "2026-12-25",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "КЛ-6 кВ РП-9 с.1- ТП-2087 с.2 в РП-325",
+      "substations": [
+        "ТП-2087"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "Джамбула, Байсеитовой, Кабанбай батыра, Фурманова - Шевченко, Панфилова, Джамбула, Байсеитовой",
+      "placeNormalized": "джамбула, байсеитовой, кабанбай батыра, фурманова шевченко, панфилова, джамбула, байсеитовой",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "689af893c922",
+      "res": 2,
+      "date": "2026-12-25",
       "timeFrom": "08:00",
       "timeTo": "17:00",
       "dispatchName": "ВЛ-0,4кВ ТП-2251",
@@ -362,122 +542,102 @@
       "repairTypeRaw": "устранение дефектов",
       "place": "Сатпаева, Айманова, Мынбаева, Гагарина",
       "placeNormalized": "сатпаева, айманова, мынбаева, гагарина",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "deaf5a0a4435",
+      "id": "d9776055a63c",
       "res": 2,
-      "date": "2026-12-18",
+      "date": "2026-12-23",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ТП-2574",
+      "dispatchName": "ВЛ-0,4 кВ ТП-2411",
       "substations": [
-        "ТП-2574"
+        "ТП-2411"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "Мынбаева, Айтиева, Абая, Ауэзова",
-      "placeNormalized": "мынбаева, айтиева, абая, ауэзова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "Толе би, Даргомыжского, Дуйсенова, Карьерная",
+      "placeNormalized": "толе би, даргомыжского, дуйсенова, карьерная",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "f96e702b6d01",
+      "id": "199539dbecd1",
       "res": 2,
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ТП-2290",
+      "dispatchName": "ТП-2547",
       "substations": [
-        "ТП-2290"
+        "ТП-2547"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "Карасай батыра, Масанчи, Богенбай батыра, Байтурсынова",
-      "placeNormalized": "карасай батыра, масанчи, богенбай батыра, байтурсынова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "Абая - Тургут Озала с-в",
+      "placeNormalized": "абая тургут озала с в",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "69ffe0c079fe",
+      "id": "e7c9e93d564b",
       "res": 2,
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ТП-2365",
+      "dispatchName": "ТП-2549",
       "substations": [
-        "ТП-2365"
+        "ТП-2549"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "Абая, Досмухамедова, Курмангазы, Шарипова",
-      "placeNormalized": "абая, досмухамедова, курмангазы, шарипова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "пр.Абая - ул.Тургут Озала (ю-в)",
+      "placeNormalized": "пр абая ул тургут озала (ю в)",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "9dbe8a524a5c",
+      "id": "4f3af9dd83c1",
       "res": 3,
-      "date": "2026-12-14",
+      "date": "2026-12-22",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-3701",
+      "dispatchName": "ВЛ-10кВ Ф.12-42А",
+      "substations": [],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "мкр.Таужолы",
+      "placeNormalized": "мкр таужолы",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "cf65ba299059",
+      "res": 3,
+      "date": "2026-12-22",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ТП-3679",
       "substations": [
-        "ТП-3701"
+        "ТП-3679"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "м-он Алгабас, ул.Жаңа құрылыс, Бабажанова, Абая.",
-      "placeNormalized": "мкр алгабас, ул жана курылыс, бабажанова, абая",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "м-он Калкаман-2, ул.Найманбаева, Валиханова, Аспандиярова, Нурпеисова",
+      "placeNormalized": "мкр калкаман 2, ул найманбаева, валиханова, аспандиярова, нурпеисова",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "d5e5d31ff080",
+      "id": "56ee58e18a08",
       "res": 3,
-      "date": "2026-12-14",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-33452",
-      "substations": [
-        "ТП-33452"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "м-он Алгабас, ул.Фариза Онгарсынова, Оракты батыр, Кара Жорга.",
-      "placeNormalized": "мкр алгабас, ул фариза онгарсынова, оракты батыр, кара жорга",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "5842d33a21d6",
-      "res": 3,
-      "date": "2026-12-14",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-3601",
-      "substations": [
-        "ТП-3601"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "м-он Калкаман-2, ул.Кененбаев, Талжанова, Байтели.",
-      "placeNormalized": "мкр калкаман 2, ул кененбаев, талжанова, байтели",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "a97bbbf2fb65",
-      "res": 3,
-      "date": "2026-12-14",
+      "date": "2026-12-22",
       "timeFrom": "08:00",
       "timeTo": "17:00",
       "dispatchName": "ВЛ-0,4кВ ТП-3423",
@@ -485,17 +645,17 @@
         "ТП-3423"
       ],
       "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
       "place": "м-он Акжар, ул.Лашын, Амина Омирзакова, Берел.",
       "placeNormalized": "мкр акжар, ул лашын, амина омирзакова, берел",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "efef4b328e60",
+      "id": "eb2cb623a8ad",
       "res": 3,
-      "date": "2026-12-14",
+      "date": "2026-12-22",
       "timeFrom": "08:00",
       "timeTo": "17:00",
       "dispatchName": "ВЛ-0,4кВ ТП-3424",
@@ -503,17 +663,17 @@
         "ТП-3424"
       ],
       "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
       "place": "м-он Акжар, ул.Рымгали Нургали, ул.Кудайберген Султанбаев, ул.Закария Белибаев",
       "placeNormalized": "мкр акжар, ул рымгали нургали, ул кудайберген султанбаев, ул закария белибаев",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "3eff6937ef0d",
+      "id": "cbb4c2a9b646",
       "res": 3,
-      "date": "2026-12-14",
+      "date": "2026-12-22",
       "timeFrom": "08:00",
       "timeTo": "17:00",
       "dispatchName": "ВЛ-0,4кВ ТП-3304",
@@ -521,51 +681,53 @@
         "ТП-3304"
       ],
       "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
       "place": "м-он Карагайлы, ул.Иван Щеголихин, ул.Амангельды, ул.Тажиева.",
       "placeNormalized": "мкр карагайлы, ул иван щеголихин, ул амангельды, ул тажиева",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "6f849c57f4dc",
+      "id": "ac266d5cbb77",
       "res": 3,
-      "date": "2026-12-15",
+      "date": "2026-12-24",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-10кВ ф. 10-127А",
-      "substations": [],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "м-он Таусамалы",
-      "placeNormalized": "мкр таусамалы",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "ded724e094c8",
-      "res": 3,
-      "date": "2026-12-15",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП - 3604",
+      "dispatchName": "РП-280 выход на ТП-3601",
       "substations": [
-        "ТП-3604"
+        "ТП-3601"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "с/т Нерудник",
-      "placeNormalized": "с/т нерудник",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "м-он Калкаман-2, ул.Кененбаев, Талжанова, Байтели.",
+      "placeNormalized": "мкр калкаман 2, ул кененбаев, талжанова, байтели",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "4c10087be6fe",
+      "id": "474b696a25ec",
       "res": 3,
-      "date": "2026-12-15",
+      "date": "2026-12-24",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ТП-3681",
+      "substations": [
+        "ТП-3681"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "м-он Калкаман-2, Найманбаева, Аспандиярова",
+      "placeNormalized": "мкр калкаман 2, найманбаева, аспандиярова",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "a773dcb8f1ba",
+      "res": 3,
+      "date": "2026-12-24",
       "timeFrom": "08:00",
       "timeTo": "17:00",
       "dispatchName": "ВЛ-0,4кВ ТП-3423",
@@ -573,123 +735,89 @@
         "ТП-3423"
       ],
       "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
       "place": "м-он Акжар, ул.Лашын, Амина Омирзакова, Берел.",
       "placeNormalized": "мкр акжар, ул лашын, амина омирзакова, берел",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "3b765d9a2ff0",
+      "id": "23228e8366d7",
       "res": 3,
-      "date": "2026-12-15",
+      "date": "2026-12-24",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-3419",
+      "dispatchName": "ВЛ-0,4кВ ТП-3424",
       "substations": [
-        "ТП-3419"
+        "ТП-3424"
       ],
       "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
-      "place": "м-он Акжар, ул.Бекешева, Даулеткерея, Кадыр Мырзалиев, Айманова",
-      "placeNormalized": "мкр акжар, ул бекешева, даулеткерея, кадыр мырзалиев, айманова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
+      "place": "м-он Акжар, ул.Рымгали Нургали, ул.Кудайберген Султанбаев, ул.Закария Белибаев",
+      "placeNormalized": "мкр акжар, ул рымгали нургали, ул кудайберген султанбаев, ул закария белибаев",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "85a3d2b75db4",
+      "id": "054954ba56a0",
       "res": 3,
-      "date": "2026-12-15",
+      "date": "2026-12-24",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-3311",
+      "dispatchName": "ВЛ-0,4кВ ТП-3408",
       "substations": [
-        "ТП-3311"
+        "ТП-3408"
       ],
       "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
-      "place": "м-он Карагайлы, ул.Ізгілік, Тажиева, Самал.",
-      "placeNormalized": "мкр карагайлы, ул изгилик, тажиева, самал",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
+      "place": "м-он Акжар, ул.Келимбетова, ул.Акниет, ул.Тарасова.",
+      "placeNormalized": "мкр акжар, ул келимбетова, ул акниет, ул тарасова",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "af17bec5d0b4",
+      "id": "ffa07c38727c",
       "res": 3,
-      "date": "2026-12-17",
+      "date": "2026-12-25",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-3314",
+      "dispatchName": "ВЛ-0,4кВ ТП-3102",
       "substations": [
-        "ТП-3314"
+        "ТП-3102"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "м-он Карагайлы, ул. Енлик-Кебек, Алтын Зан, Айша биби.",
-      "placeNormalized": "мкр карагайлы, ул енлик кебек, алтын зан, айша биби",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "м-он Таусамалы, ул.Шакен Ниязбеков, Молдагуловой, Кажимукана.",
+      "placeNormalized": "мкр таусамалы, ул шакен ниязбеков, молдагуловой, кажимукана",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "a2b201ceb778",
+      "id": "cdeb89530828",
       "res": 3,
-      "date": "2026-12-17",
+      "date": "2026-12-25",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-3110",
+      "dispatchName": "ТП-3680",
       "substations": [
-        "ТП-3110"
+        "ТП-3680"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "м-он Таусамалы, ул.Найманбай батыр, Грозы, Рыскулова.",
-      "placeNormalized": "мкр таусамалы, ул найманбай батыр, грозы, рыскулова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "м-он Калкаман-2, ул.Айтей батыра, Алтынсарина",
+      "placeNormalized": "мкр калкаман 2, ул айтей батыра, алтынсарина",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "1492d9866b23",
+      "id": "2fbe623d5a01",
       "res": 3,
-      "date": "2026-12-17",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-3602",
-      "substations": [
-        "ТП-3602"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "м-он Шугыла, ул.Таргап.",
-      "placeNormalized": "мкр шугыла, ул таргап",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "0949e59a1583",
-      "res": 3,
-      "date": "2026-12-17",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-10кВ ф.14-171А",
-      "substations": [],
-      "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
-      "place": "м-он Акжар",
-      "placeNormalized": "мкр акжар",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "c6b0efacf451",
-      "res": 3,
-      "date": "2026-12-17",
+      "date": "2026-12-25",
       "timeFrom": "08:00",
       "timeTo": "17:00",
       "dispatchName": "ВЛ-0,4кВ ТП-3423",
@@ -697,357 +825,197 @@
         "ТП-3423"
       ],
       "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
       "place": "м-он Акжар, ул.Лашын, Амина Омирзакова, Берел.",
       "placeNormalized": "мкр акжар, ул лашын, амина омирзакова, берел",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "037e1759fce8",
+      "id": "62837801f1dd",
       "res": 3,
-      "date": "2026-12-17",
+      "date": "2026-12-25",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-3414",
+      "dispatchName": "ВЛ-0,4кВ ТП-3424",
       "substations": [
-        "ТП-3414"
+        "ТП-3424"
       ],
       "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
-      "place": "м-он Акжар, ул.М.Абдикалыков, Сұлтан Байсұлтанов, Тарасова.",
-      "placeNormalized": "мкр акжар, ул м абдикалыков, султан байсултанов, тарасова",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
+      "place": "м-он Акжар, ул.Рымгали Нургали, ул.Кудайберген Султанбаев, ул.Закария Белибаев",
+      "placeNormalized": "мкр акжар, ул рымгали нургали, ул кудайберген султанбаев, ул закария белибаев",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "ad930ddb85b2",
+      "id": "317b93970a02",
       "res": 3,
-      "date": "2026-12-17",
+      "date": "2026-12-25",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-3311",
+      "dispatchName": "ВЛ-0,4кВ ТП-3425",
       "substations": [
-        "ТП-3311"
+        "ТП-3425"
       ],
       "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
-      "place": "м-он Карагайлы, ул.Ізгілік, Тажиева, Самал.",
-      "placeNormalized": "мкр карагайлы, ул изгилик, тажиева, самал",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "repairTypeRaw": "подрядный ТОО \"Reco Stroy\"",
+      "place": "м-он Акжар, ул.Кұртка, ул.Касым Толебеков, ул.Аққұяш.",
+      "placeNormalized": "мкр акжар, ул куртка, ул касым толебеков, ул аккуяш",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "9ff56b25a580",
-      "res": 3,
-      "date": "2026-12-18",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-10кВ ф.14- 42А",
-      "substations": [],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "м-он. Акжар, Абайские дачи",
-      "placeNormalized": "мкр акжар, абайские дачи",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "fd64ce965b03",
-      "res": 3,
-      "date": "2026-12-18",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-3603",
-      "substations": [
-        "ТП-3603"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "мкр.Шугыла. ул.Сабденова, Аширбек Сыгай.",
-      "placeNormalized": "мкр шугыла ул сабденова, аширбек сыгай",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "2a568738db5f",
-      "res": 3,
-      "date": "2026-12-18",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-3423",
-      "substations": [
-        "ТП-3423"
-      ],
-      "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
-      "place": "м-он Акжар, ул.Лашын, Амина Омирзакова, Берел.",
-      "placeNormalized": "мкр акжар, ул лашын, амина омирзакова, берел",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "2cebd11f8f87",
-      "res": 3,
-      "date": "2026-12-18",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-3413",
-      "substations": [
-        "ТП-3413"
-      ],
-      "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
-      "place": "м-он Акжар, ул.Ер Төстік, Амина Омирзакова, Даулеткерей",
-      "placeNormalized": "мкр акжар, ул ер тостик, амина омирзакова, даулеткерей",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "fa230d1ae0b5",
-      "res": 3,
-      "date": "2026-12-18",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-3304",
-      "substations": [
-        "ТП-3304"
-      ],
-      "repairType": "contractor_works",
-      "repairTypeRaw": "подрядный ТОО \"Reco Story\"",
-      "place": "м-он Карагайлы, ул.Иван Щеголихин, ул.Амангельды, ул.Тажиева.",
-      "placeNormalized": "мкр карагайлы, ул иван щеголихин, ул амангельды, ул тажиева",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "9d758c543397",
+      "id": "a2254e85a7e9",
       "res": 4,
-      "date": "2026-12-14",
+      "date": "2026-12-22",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-4506 н/в вых. \"Север\",\"Восток\"",
+      "dispatchName": "ВЛ-0,4кВ ТП-4366 н/в вых. \"Север\"",
       "substations": [
-        "ТП-4506"
+        "ТП-4366"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "улМайбороды д.1-д.40;ул.Чкалова д.7-д.50;ул.Мицкевича д.1-д.18, ул.Ғанибет д.5 -д.22А, ул.Байкальская д.1 -д.50, ул.Станкевича д.20-д.41; ул.Кольцова д.2-д.14; ул.Чимкентская д.1; ул.Ахан Серэ д.46/506; ул.Глинки д.2- д.20; ул.Ашхабадская д.1- д.14",
-      "placeNormalized": "улмайбороды д 1 д 40; ул чкалова д 7 д 50; ул мицкевича д 1 д 18, ул ганибет д 5 д 22а, ул байкальская д 1 д 50, ул станкевича д 20 д 41; ул кольцова д 2 д 14; ул чимкентская д 1; ул ахан серэ д 46/506; ул глинки д 2 д 20; ул ашхабадская д 1 д 14",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "м-он Карасу, ул.Восточная д.3-д.22, ,пер.Алматинский, д.2-д.4, ул.Шоссейная, д.1-д.29, ул.Заводская, д.1-76, ул.Мостовая д.65-93, ул.Северное кольцо д.178,ул.Центральная д.155А",
+      "placeNormalized": "мкр карасу, ул восточная д 3 д 22,,пер алматинский, д 2 д 4, ул шоссейная, д 1 д 29, ул заводская, д 1 76, ул мостовая д 65 93, ул северное кольцо д 178, ул центральная д 155а",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "81761c74fa26",
+      "id": "6cf64141ead2",
       "res": 4,
-      "date": "2026-12-15",
+      "date": "2026-12-22",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-4532 н/в вых. \"ВЛ-1\"",
+      "dispatchName": "ВЛ-0,4кВ ТП-4716 н/в вых. \"Юг\"",
       "substations": [
-        "ТП-4532"
+        "ТП-4716"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Еңлікгүл с д.1 по д.70,ул.Кожамьярова с д.1 по д.71А,ул.Помяловского с д.19 по д.66,ул.Жансугурова с д.430 по д.476,ул.Василевского с д.31 по д.64,ул.Чигорина с д.37 по д.56,ул.Бурундайская УЧ173В/16,УЧ173/16А,УЧ173/15,ул.Паладинна д.251,257Г,УЧ251/5,УЧ251/14,УЧ173/19,УЧ257Г/1,УЧ257Ж,257Г/2,139А/1",
-      "placeNormalized": "ул енликгул с д 1 по д 70, ул кожамьярова с д 1 по д 71а, ул помяловского с д 19 по д 66, ул жансугурова с д 430 по д 476, ул василевского с д 31 по д 64, ул чигорина с д 37 по д 56, ул бурундайская уч173в/16,уч173/16а,уч173/15, ул паладинна д 251,257г,уч251/5,уч251/14,уч173/19,уч257г/1,уч257ж,257г/2,139а/1",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "мкр.Ожет ул.Ауэзова д.1-д.47А, д.65; ул.Ж.Садуакасова д.2- д.35; ул.Бекболата д.1- д.110",
+      "placeNormalized": "мкр ожет ул ауэзова д 1 д 47а, д 65; ул ж садуакасова д 2 д 35; ул бекболата д 1 д 110",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "fe630ec29aa4",
+      "id": "4da77baf851b",
       "res": 4,
-      "date": "2026-12-17",
+      "date": "2026-12-24",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-4628 н/в вых. \"Юг\"",
+      "dispatchName": "ВЛ-0,4кВ ТП-4302 н/в вых. \"Восток\"",
       "substations": [
-        "ТП-4628"
+        "ТП-4302"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "ул. Хмельницкого д.1-.д.29, ул. Орджоникидзе,д.150-д.152, ул. Новосибирская,1,1А,2,4,6,8,5,7,7А,5А,9А., ул. Бакинская,1,2,4,8,5,6,9,ул. Свердлова, 25, ул. Таштитова,д.78-д.80, ул. Куйбышева,5,7,6,8,21,22А,29,31,20,24,28,32,30, ул. Староэлеватоская,17,10,11,19,21,18,17,11,13,17,21А,23,25,29,27, ул. Свердлова,30",
-      "placeNormalized": "ул хмельницкого д 1 д 29, ул орджоникидзе,д 150 д 152, ул новосибирская,1,1а,2,4,6,8,5,7,7а,5а,9а, ул бакинская,1,2,4,8,5,6,9, ул свердлова, 25, ул таштитова,д 78 д 80, ул куйбышева,5,7,6,8,21,22а,29,31,20,24,28,32,30, ул староэлеватоская,17,10,11,19,21,18,17,11,13,17,21а,23,25,29,27, ул свердлова,30",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "ул.Папанина д.2-д.53Д;ул.Потанина д.240-д.267,ул.Герцена д.99-д.110, ул.Джангильдина д.207,д.207 д.230, ул.Нур Алем д.98,д.98, ул.Стальского д.3-д.22А, ул.Якубова д.1,1А,1Б,1В,2А, ул.Руставели д.1Б, 4,5А,6.ул.Ереванская д.2А,д.2Г",
+      "placeNormalized": "ул папанина д 2 д 53д; ул потанина д 240 д 267, ул герцена д 99 д 110, ул джангильдина д 207,д 207 д 230, ул нур алем д 98,д 98, ул стальского д 3 д 22а, ул якубова д 1,1а,1б,1в,2а, ул руставели д 1б, 4,5а,6 ул ереванская д 2а,д 2г",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "8d2a09be2021",
+      "id": "52aadb694260",
       "res": 4,
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-4419 н/в вых. \"Восток\"",
+      "dispatchName": "ВЛ-0,4кВ ТП-4537 н/в вых. \"ВЛ-1\"",
       "substations": [
-        "ТП-4419"
+        "ТП-4537"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Щелкова с д.25 по д.38А,Б,Г,Д,Ж,З,Е, ул.Орджоникидзе с д.198 по д.295, ул.Гете Иоганна д.322, ул.Суюнбая д.263/11,263/12,263/13,263/14,263/15,263/16,263/17,263/19,263/21,263/20 ул.Димитрова с д.17 по д.92",
-      "placeNormalized": "ул щелкова с д 25 по д 38а,б,г,д,ж,з,е, ул орджоникидзе с д 198 по д 295, ул гете иоганна д 322, ул суюнбая д 263/11,263/12,263/13,263/14,263/15,263/16,263/17,263/19,263/21,263/20 ул димитрова с д 17 по д 92",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "ул.Омарова Ильяса д.1по 1; ул.Жансугурова д. 264 по 439; ул.Кассина д.95; ул.Дулатова д. д.92 по 107; ул.Довженко д.50,51; ул.Осенняя д.18 по 33",
+      "placeNormalized": "ул омарова ильяса д 1по 1; ул жансугурова д 264 по 439; ул кассина д 95; ул дулатова д д 92 по 107; ул довженко д 50,51; ул осенняя д 18 по 33",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "53600dfd9a6a",
-      "res": 5,
-      "date": "2026-12-14",
-      "timeFrom": "09:00",
-      "timeTo": "17:00",
-      "dispatchName": "РУ-10/0,4кВ ТП-5132",
-      "substations": [
-        "ТП-5132"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Лескова, д.23, 28, пр. Назарбаева д.187, д.187А, пр. Абая д.10в",
-      "placeNormalized": "ул лескова, д 23, 28, пр назарбаева д 187, д 187а, пр абая д 10в",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "95e35626a294",
-      "res": 5,
-      "date": "2026-12-14",
-      "timeFrom": "09:00",
-      "timeTo": "17:00",
-      "dispatchName": "РУ-0,4кВ ТП-5604",
-      "substations": [
-        "ТП-5604"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Абиш Кекилбайулы\\ул.Розыбакиева\\пр.Аль-Фараби \\ул.20-линия",
-      "placeNormalized": "ул абиш кекилбайулы\\ ул розыбакиева\\ пр аль фараби \\ ул 20 линия",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "50867d6cea20",
-      "res": 5,
-      "date": "2026-12-14",
-      "timeFrom": "09:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-5173",
-      "substations": [
-        "ТП-5173"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Римского-Корсакова 21,21а, ул.Маркова 20,22,24а, ул.Бухар Жирау 2,4, ул.Байтурсынова 135, ул.Габдуллина 9,48,17, ул.Огородная 8,12",
-      "placeNormalized": "ул римского корсакова 21,21а, ул маркова 20,22,24а, ул бухар жирау 2,4, ул байтурсынова 135, ул габдуллина 9,48,17, ул огородная 8,12",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "0984c1973df7",
-      "res": 5,
-      "date": "2026-12-17",
-      "timeFrom": "09:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-5295",
-      "substations": [
-        "ТП-5295"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Центральная\\ул.Дзержинского/ул.Энергетическая\\ул.Западная",
-      "placeNormalized": "ул центральная\\ ул дзержинского/ ул энергетическая\\ ул западная",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "a4d8af600a4e",
-      "res": 5,
-      "date": "2026-12-17",
-      "timeFrom": "09:00",
-      "timeTo": "17:00",
-      "dispatchName": "РУ-0,4кВ ТП-5668",
-      "substations": [
-        "ТП-5668"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "мкр.Архат/пр.Дулати/7-я улица /ул.Квартал С",
-      "placeNormalized": "мкр архат/ пр дулати/7 я ул / ул квартал с",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "559a4f1b43d7",
-      "res": 5,
-      "date": "2026-12-18",
-      "timeFrom": "09:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-5041",
-      "substations": [
-        "ТП-5041"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "мкр.Алатау, ул.Мостовая/ул.Центральная",
-      "placeNormalized": "мкр алатау, ул мостовая/ ул центральная",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "3658a7098735",
-      "res": 5,
-      "date": "2026-12-18",
-      "timeFrom": "09:00",
-      "timeTo": "17:00",
-      "dispatchName": "РУ-0,4кВ ТП-5668",
-      "substations": [
-        "ТП-5668"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "мкр.Архат/пр.Дулати/7-я улица /ул.Квартал С",
-      "placeNormalized": "мкр архат/ пр дулати/7 я ул / ул квартал с",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "264f26e6a28e",
+      "id": "d17e6471bb2d",
       "res": 6,
-      "date": "2026-12-14",
+      "date": "2026-12-22",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-6217",
+      "dispatchName": "РУ-10кВ ТП-6428 с.1",
       "substations": [
-        "ТП-6217"
+        "ТП-6428"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "г.Алматы, п.Юбилейный, ул.Омарова, д.43; с/т Монтажник, д.11-77; с/т Коктобе, д.УЧ1-219; с/т Вентиляционник, д.УЧ2-133; с/т \"Магистраль\", д.3-77; ПК \"Горный Гигант\", д.2013, 2051",
-      "placeNormalized": "г алматы, п юбилейный, ул омарова, д 43; с/т монтажник, д 11 77; с/т коктобе, д уч1 219; с/т вентиляционник, д уч2 133; с/т магистраль, д 3 77; пк горный гигант, д 2013, 2051",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "ул.Керей-Жәнібек хандар, д.127, ул.Керей-Жәнібек хандар, д.103В, д.137, д.97, д.135, ул. Горная, уг.ул. Ондасынова. ТОО\"KNG Finance\", ГКП на ПХВ акимата города Алматы \"Алматы Қала Жарық\",Пос-во Сауд. Аравии, Филиал № 1 \"Арман\" ТОО \"Корпорация Алмалы\", [частное лицо], ТОО \"Корпорация Алмалы\", АО \"СПК \"Алматы\". ул.Керей-Жәнібек хандар, д.78-130",
+      "placeNormalized": "ул керей жанибек хандар, д 127, ул керей жанибек хандар, д 103в, д 137, д 97, д 135, ул горная, уг ул ондасынова тоо kng finance, гкп на пхв акимата города алматы алматы кала жарык,пос во сауд аравии, филиал № 1 арман тоо корпорация алмалы,, тоо корпорация алмалы, ао спк алматы ул керей жанибек хандар, д 78 130",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "6dce190dd2a8",
+      "id": "946aacaa6a32",
       "res": 6,
-      "date": "2026-12-14",
+      "date": "2026-12-22",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "РУ-10кВ ТП-6513 с.2",
+      "substations": [
+        "ТП-6513"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "г.Алматы, м-он Самал-2, д.2Б, 12, 22 кор.1, 228В",
+      "placeNormalized": "г алматы, мкр самал 2, д 2б, 12, 22 кор 1, 228в",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "e8178485e2ea",
+      "res": 6,
+      "date": "2026-12-22",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ВЛ-0,4кВ ТП-6304",
+      "substations": [
+        "ТП-6304"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "м-он Кок-Тюбе, ул.Джабаева, д.9-134; м-он Кок-Тюбе, пер.Джабаева, д.9-130; м-он Кок-Тобе, ул.Розы Баглановой, д.26-132, д.УЧ94; м-он Кок-Тюбе, ул.Космонавтов, д.2-24; м-он Кок-Тобе, ул.Ақтаңгер, д.1-23; м-он Кок-Тобе, ул.Талгата Бигельдинова, д.50-86; м-он Кок-Тюбе, ул.Азербаева, д.26-28; м-он Кок-Тюбе, ул.Космодемьянская, д.1",
+      "placeNormalized": "мкр кок тюбе, ул джабаева, д 9 134; мкр кок тюбе, пер джабаева, д 9 130; мкр кок тобе, ул розы баглановой, д 26 132, д уч94; мкр кок тюбе, ул космонавтов, д 2 24; мкр кок тобе, ул актангер, д 1 23; мкр кок тобе, ул талгата бигельдинова, д 50 86; мкр кок тюбе, ул азербаева, д 26 28; мкр кок тюбе, ул космодемьянская, д 1",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "e13c41363ac3",
+      "res": 6,
+      "date": "2026-12-22",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ТП-6163 РУ-6/0,4кВ",
+      "substations": [
+        "ТП-6163"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "ул.Есенберлина, д.155 [частное лицо], ТОО \"Михайлюк, Сороколат и партнеры - патентные поверенные\", ТОО \"ТООБОТАКАН\", [частное лицо], ПКСК \"Тазалык\", [частное лицо], [частное лицо], [частное лицо], [ИП], [частное лицо], [частное лицо], [частное лицо], ТОО \"Bars Holding (Барс Холдинг)\", [ИП] ул.Есенберлина, д.155",
+      "placeNormalized": "ул есенберлина, д 155, тоо михайлюк, сороколат и партнеры патентные поверенные, тоо тооботакан,, пкск тазалык,,,,,,,, тоо bars holding (барс холдинг), ул есенберлина, д 155",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "70cdaf2e2c28",
+      "res": 6,
+      "date": "2026-12-22",
       "timeFrom": "08:00",
       "timeTo": "17:00",
       "dispatchName": "ВЛ-0,4кВ ТП-6525",
@@ -1056,19 +1024,55 @@
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Сатпаева, Луганского; ул.Луганского, д.29-89; ул.Керей-Жәнібек хандар, д.1-18; ул.Бегалина, д.176А-224; ул.Ужгородская, д.1-11; ул.Батурина, д.1-16; АО \"Казахтелеком\"; Филиал УМГ АО \"Интергаз Центральная Азия\"",
-      "placeNormalized": "ул сатпаева, луганского; ул луганского, д 29 89; ул керей жанибек хандар, д 1 18; ул бегалина, д 176а 224; ул ужгородская, д 1 11; ул батурина, д 1 16; ао казахтелеком; филиал умг ао интергаз центральная азия",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "ул.Луганского, д.29-89; ул.Керей-Жәнібек хандар, д.1-18; ул.Бегалина, д.176А-224; ул.Ужгородская, д.1-11; ул.Батурина, д.1-16; АО \"Казахтелеком\"; Филиал УМГ АО \"Интергаз Центральная Азия\"",
+      "placeNormalized": "ул луганского, д 29 89; ул керей жанибек хандар, д 1 18; ул бегалина, д 176а 224; ул ужгородская, д 1 11; ул батурина, д 1 16; ао казахтелеком; филиал умг ао интергаз центральная азия",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "7859bc0e752c",
+      "id": "503621469e22",
       "res": 6,
-      "date": "2026-12-14",
+      "date": "2026-12-24",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-6304 руб. \"Юг\"",
+      "dispatchName": "РУ-10кВ ТП-6403",
+      "substations": [
+        "ТП-6403"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "ул.Тайманова, д.224 РДТ \"Алматытелеком\"- ф. АО\"Казахтелеком\", ПКСК \"Мерей\", ул.Тайманова, д.151 Филиал № 1 \"Арман\" ТОО \"Корпорация Алмалы\",пр.Достык, д.300/4, ул.Тайманова, д.224А, ул.Тайманова, д.224, ул.Тайманова, д.153Б, д.153А, 153, 173",
+      "placeNormalized": "ул тайманова, д 224 рдт алматытелеком ф ао казахтелеком, пкск мерей, ул тайманова, д 151 филиал № 1 арман тоо корпорация алмалы, пр достык, д 300/4, ул тайманова, д 224а, ул тайманова, д 224, ул тайманова, д 153б, д 153а, 153, 173",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "4e4cca6b8c8a",
+      "res": 6,
+      "date": "2026-12-24",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ВЛ-0,4кВ ТП-6525",
+      "substations": [
+        "ТП-6525"
+      ],
+      "repairType": "defect_elimination",
+      "repairTypeRaw": "устранение дефектов",
+      "place": "ул.Луганского, д.29-89; ул.Керей-Жәнібек хандар, д.1-18; ул.Бегалина, д.176А-224; ул.Ужгородская, д.1-11; ул.Батурина, д.1-16; АО \"Казахтелеком\"; Филиал УМГ АО \"Интергаз Центральная Азия\"",
+      "placeNormalized": "ул луганского, д 29 89; ул керей жанибек хандар, д 1 18; ул бегалина, д 176а 224; ул ужгородская, д 1 11; ул батурина, д 1 16; ао казахтелеком; филиал умг ао интергаз центральная азия",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
+    },
+    {
+      "id": "d8c178802c56",
+      "res": 6,
+      "date": "2026-12-24",
+      "timeFrom": "08:00",
+      "timeTo": "17:00",
+      "dispatchName": "ВЛ-0,4кВ ТП-6304",
       "substations": [
         "ТП-6304"
       ],
@@ -1076,302 +1080,14 @@
       "repairTypeRaw": "устранение дефектов",
       "place": "м-он Кок-Тюбе, ул.Джабаева, д.9-134; м-он Кок-Тюбе, пер.Джабаева, д.9-130; м-он Кок-Тобе, ул.Розы Баглановой, д.26-132, д.УЧ94; м-он Кок-Тюбе, ул.Космонавтов, д.2-24; м-он Кок-Тобе, ул.Ақтаңгер, д.1-23; м-он Кок-Тобе, ул.Талгата Бигельдинова, д.50-86; м-он Кок-Тюбе, ул.Азербаева, д.26-28; м-он Кок-Тюбе, ул.Космодемьянская, д.1",
       "placeNormalized": "мкр кок тюбе, ул джабаева, д 9 134; мкр кок тюбе, пер джабаева, д 9 130; мкр кок тобе, ул розы баглановой, д 26 132, д уч94; мкр кок тюбе, ул космонавтов, д 2 24; мкр кок тобе, ул актангер, д 1 23; мкр кок тобе, ул талгата бигельдинова, д 50 86; мкр кок тюбе, ул азербаева, д 26 28; мкр кок тюбе, ул космодемьянская, д 1",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "54431de257fc",
+      "id": "1c02b7514e64",
       "res": 6,
-      "date": "2026-12-14",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-6169 РУ-6/0,4кВ",
-      "substations": [
-        "ТП-6169"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "г. Алматы, ул. Барибаева, д. 43, 43/1–43/10; ул. Тулебаева, д. 49/1,н.п 36-569 Г305.",
-      "placeNormalized": "г алматы, ул барибаева, д 43, 43/1 43/10; ул тулебаева, д 49/1,н п 36 569 г305",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "d6c4378cc407",
-      "res": 6,
-      "date": "2026-12-14",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-6438 РУ-10кВ сек.2",
-      "substations": [
-        "ТП-6438"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "пр. Достык, д.105/5-226а, ул.Луганского, д.96, оф.2-151, ул.Елебекова, д.5-28, ул.Таттимбета, д.36, ул.Сырмақ, д.2-40, ул.Елебекова, д.12-46/13, ул.Рубинштейна, д.7-42, ул.Каменистая, д.27, КГУ \"Школа -гимназия № 30\", УО \"Школа предпринимателей\", ТОО \"Керуен\", ГУ\"КНБ РК по городу Алматы\", ГКП на ПХВ акимата города Алматы \"Алматы Қала Жарық\", [ИП], КГУ \"Дом \"Надежды\" УО г. Алматы",
-      "placeNormalized": "пр достык, д 105/5 226а, ул луганского, д 96, оф 2 151, ул елебекова, д 5 28, ул таттимбета, д 36, ул сырмак, д 2 40, ул елебекова, д 12 46/13, ул рубинштейна, д 7 42, ул каменистая, д 27, кгу школа гимназия № 30, уо школа предпринимателей, тоо керуен, гу кнб рк по городу алматы, гкп на пхв акимата города алматы алматы кала жарык,, кгу дом надежды уо г алматы",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "184a878da872",
-      "res": 6,
-      "date": "2026-12-14",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-6174 РУ-6/0,4кВ",
-      "substations": [
-        "ТП-6174"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "г. Алматы, ул. Бегалина, д. 7, квартиры 1–192, 194–234, 149а, 149б, 2а, н.п. 259; г. Алматы, ул. Бегалина, д. 7, помещения без номера (3 записи), н.п. 262 (2 записи), н.п. 263, 253, 264, 258, 252, 255, 256, 260, 248, 247, 254, 250, 257, Г286, Г305, н.п. 272, 269, 273, Г313, н.п. 270, 271, Г311, Г293, н.п. 266, 299, Гг281, н.п. 251, 246, 249 и 261.",
-      "placeNormalized": "г алматы, ул бегалина, д 7, квартиры 1 192, 194 234, 149а, 149б, 2а, н п 259; г алматы, ул бегалина, д 7, помещения без номера (3 записи), н п 262 (2 записи), н п 263, 253, 264, 258, 252, 255, 256, 260, 248, 247, 254, 250, 257, г286, г305, н п 272, 269, 273, г313, н п 270, 271, г311, г293, н п 266, 299, гг281, н п 251, 246, 249 и 261",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "9e5585a03bf8",
-      "res": 6,
-      "date": "2026-12-15",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-6071",
-      "substations": [
-        "ТП-6071"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Оренбургская, д.16, 17-41, 202, ул. Оренбурская уг. ул. Шухова.ГКП на ПХВ акимата города Алматы \"Алматы Қала Жарық\", РДТ \"Алматытелеком\"- ф. АО\"Казахтелеком\", ГККП \"Дом школьников №5\", КГУ \"Общеобр. школа №64\". ул.Шокая Мустафы, д.55, 25, ул.Брянская, д.2- 6.ул.Шухова, д.28-74, ул.Портартурская, д.23, ул.Айдын, д.16-20, ул.Ахметсафина, д.13А-28, ул.Тажбенова, д.1-29, ул.Базарбаева, д.2-30, ул.Таллинская, д.1-4, ул.Луговая, д.1-20",
-      "placeNormalized": "ул оренбургская, д 16, 17 41, 202, ул оренбурская уг ул шухова гкп на пхв акимата города алматы алматы кала жарык, рдт алматытелеком ф ао казахтелеком, гккп дом школьников №5, кгу общеобр школа №64 ул шокая мустафы, д 55, 25, ул брянская, д 2 6 ул шухова, д 28 74, ул портартурская, д 23, ул айдын, д 16 20, ул ахметсафина, д 13а 28, ул тажбенова, д 1 29, ул базарбаева, д 2 30, ул таллинская, д 1 4, ул луговая, д 1 20",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "0217475ecbf4",
-      "res": 6,
-      "date": "2026-12-15",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-6011",
-      "substations": [
-        "ТП-6011"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Орманова, д.17-115, 119, д.25 оф.1; АО \"Тартып\"; м-он Кок-Тобе, ул.Розы Баглановой, д.136; ул.Джабаева, д.136; ул.Есенберлина, д.189А-219; ул.Апорт, д.55-61; м-он Кок-Тобе, ул.Сагадат Нурмагамбетов, д.119",
-      "placeNormalized": "ул орманова, д 17 115, 119, д 25 оф 1; ао тартып; мкр кок тобе, ул розы баглановой, д 136; ул джабаева, д 136; ул есенберлина, д 189а 219; ул апорт, д 55 61; мкр кок тобе, ул сагадат нурмагамбетов, д 119",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "086c8d7c283a",
-      "res": 6,
-      "date": "2026-12-15",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-6304 руб. \"Юг\"",
-      "substations": [
-        "ТП-6304"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "м-он Кок-Тюбе, ул.Джабаева, д.9-134; м-он Кок-Тюбе, пер.Джабаева, д.9-130; м-он Кок-Тобе, ул.Розы Баглановой, д.26-132, д.УЧ94; м-он Кок-Тюбе, ул.Космонавтов, д.2-24; м-он Кок-Тобе, ул.Ақтаңгер, д.1-23; м-он Кок-Тобе, ул.Талгата Бигельдинова, д.50-86; м-он Кок-Тюбе, ул.Азербаева, д.26-28; м-он Кок-Тюбе, ул.Космодемьянская, д.1",
-      "placeNormalized": "мкр кок тюбе, ул джабаева, д 9 134; мкр кок тюбе, пер джабаева, д 9 130; мкр кок тобе, ул розы баглановой, д 26 132, д уч94; мкр кок тюбе, ул космонавтов, д 2 24; мкр кок тобе, ул актангер, д 1 23; мкр кок тобе, ул талгата бигельдинова, д 50 86; мкр кок тюбе, ул азербаева, д 26 28; мкр кок тюбе, ул космодемьянская, д 1",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "e56e5f47d856",
-      "res": 6,
-      "date": "2026-12-15",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-6066 РУ-0,4кВ",
-      "substations": [
-        "ТП-6066"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Буровая, д.46,87. [ИП], ГКП на ПХВ акимата города Алматы \"Алматы Қала Жарық\".м-он Думан, ул.Нура, д.1-30, м-он Думан, ул.Абжаппаров, д.1-150, ул.Дачи, д.Б/Н, с.Бесагаш, ул.Нуркайымбай Даркенбаев, д.51, ул.Улытау, д.1-30, с.Бесагаш, ул.Суйінбай, д.34, м-он Думан, ул.Лиманова, д.5/1, с/о \"Бесагашский\", ул.с.Бесагаш, д.УЧ3А, кв.6, с.Бесагаш, ул.Суйінбай, д.42, ул.Келес, д.1-30, м-он Думан, ул.Нура, д.1-30, ул.Кобда, д.1-30, ул.Алакол, д.1-30, ул.Жасыбай, д.1-30, ул.Улытау, д.1-30, ул.Борабай, д.1-80, ул.Абжаппаров, д.1-20, ул.Бердибаева, д.1-10, ул.Алакол, д.1-10, ул.Лиманова, д.1/50, ул.Анарахай, д.61, ул.10 лет [частное лицо], д.80-90, с.Бесагаш, ул.ПК \"Луч Востока\", д.УЧ675",
-      "placeNormalized": "ул буровая, д 46,87, гкп на пхв акимата города алматы алматы кала жарык мкр думан, ул нура, д 1 30, мкр думан, ул абжаппаров, д 1 150, ул дачи, д б/н, с бесагаш, ул нуркайымбай даркенбаев, д 51, ул улытау, д 1 30, с бесагаш, ул суйинбай, д 34, мкр думан, ул лиманова, д 5/1, с/о бесагашский, ул с бесагаш, д уч3а, кв 6, с бесагаш, ул суйинбай, д 42, ул келес, д 1 30, мкр думан, ул нура, д 1 30, ул кобда, д 1 30, ул алакол, д 1 30, ул жасыбай, д 1 30, ул улытау, д 1 30, ул борабай, д 1 80, ул абжаппаров, д 1 20, ул бердибаева, д 1 10, ул алакол, д 1 10, ул лиманова, д 1/50, ул анарахай, д 61, ул 10 лет, д 80 90, с бесагаш, ул пк луч востока, д уч675",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "26fbf8c9164e",
-      "res": 6,
-      "date": "2026-12-15",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-6478 РУ-10кВ",
-      "substations": [
-        "ТП-6478"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "пр.Достык, д.240 ТОО \"Компания Достар\"",
-      "placeNormalized": "пр достык, д 240 тоо компания достар",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "10fedb016cbd",
-      "res": 6,
-      "date": "2026-12-15",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-6289 РУ-6/0,4кВ",
-      "substations": [
-        "ТП-6289"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "пр.Достык, д.44, оф., пр.Достык, д.44 А, оф.89, д.42 А, 44, 42,42Б, 42/1, д.44 ч/А2, ул.Кабанбай батыра, д.68/51, ул.Зенкова, д., ул.Зенкова, д.59, пом.147, уг.Кабанбай батыра, ул.Зенкова, д.59, пр. Достык, д.42Б/68, н.п.28, РГП на ПХВ \"Институт археологии им. А.Х.Маргулана\" КНМО и Н РК, [ИП], ТОО \"ЭйПиЭс-Инв.\", ТОО \"KAZ PRESS\", ТОО \"Компания. Отау Синема\", ТОО \"Компания\"ТАЙМАС LTD\", [ИП], ГКП на ПХВ акимата города Алматы \"Алматы Қала Жарық\", КГУ \"Централизованная библиотечная система г. Алматы\", ПК \"Образцовый дом\", ТОО \"КСМК-1\", ТОО \"КСМК-1\", [ИП], ОО \"Достык 44\", [ИП], [ИП], ТОО Компания \"SANAT\", ТОО \"BTcom infocommunications\", ПКСК \"Союз\". ул.Зенкова, д.59, пр.Достык, д.42, 42А, 44",
-      "placeNormalized": "пр достык, д 44, оф, пр достык, д 44 а, оф 89, д 42 а, 44, 42,42б, 42/1, д 44 ч/а2, ул кабанбай батыра, д 68/51, ул зенкова, д, ул зенкова, д 59, пом 147, уг кабанбай батыра, ул зенкова, д 59, пр достык, д 42б/68, н п 28, ргп на пхв институт археологии им а х маргулана кнмо и н рк,, тоо эйпиэс инв, тоо kaz press, тоо компания отау синема, тоо компания таймас ltd,, гкп на пхв акимата города алматы алматы кала жарык, кгу централизованная библиотечная система г алматы, пк образцовый дом, тоо ксмк 1, тоо ксмк 1,, оо достык 44,,, тоо компания sanat, тоо btcom infocommunications, пкск союз ул зенкова, д 59, пр достык, д 42, 42а, 44",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "bdb3ed14ddc8",
-      "res": 6,
-      "date": "2026-12-15",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-6524 РУ-6/0,4кВ",
-      "substations": [
-        "ТП-6524"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "пр.Достык, д.91/1 ТОО \"WR Market Group\", пр.Достык, д.91/1 АФ АО\"Казпочта\"\"Алматинский почтамп\", пр.Достык, д.91/1 ТОО\"АЛСИ Управление активами\", пр.Достык, д.91/2 АО \"АТФБанк\", мкр. \"Самал-2\", д.91/6 ГКП на ПХВ акимата города Алматы \"Алматы Қала Жарық\", пр. Достык, уг.ул.Кабанбай батыра ГКП на ПХВ акимата города Алматы \"Алматы Қала Жарық\", м-он \"Самал-2\", д.2 а ВП1, м-он \"Самал-2\", д.22 КГУ \"Школа-лицей 131\", м-он \"Самал-2\", д.2А ПКСК \"Медет\", пр.Достык, д.91/1 ПКСК \"Медет\". пр.Достык, д.91/1, пр.Достык, д.91Б, м-он\"Самал-2\", д.2, 2А",
-      "placeNormalized": "пр достык, д 91/1 тоо wr market group, пр достык, д 91/1 аф ао казпочта алматинский почтамп, пр достык, д 91/1 тоо алси управление активами, пр достык, д 91/2 ао атфбанк, мкр самал 2, д 91/6 гкп на пхв акимата города алматы алматы кала жарык, пр достык, уг ул кабанбай батыра гкп на пхв акимата города алматы алматы кала жарык, мкр самал 2, д 2 а вп1, мкр самал 2, д 22 кгу школа лицей 131, мкр самал 2, д 2а пкск медет, пр достык, д 91/1 пкск медет пр достык, д 91/1, пр достык, д 91б, мкр самал 2, д 2, 2а",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "41db67e57a72",
-      "res": 6,
-      "date": "2026-12-17",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-6115",
-      "substations": [
-        "ТП-6115"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Жургенова 31,Нусупбекова 29/13,Ашимбаева 15,17,Потанина 20/4,Ашимбаева 14,17,23,Баишиева 12,22,Джангельдина 10,11,13,15,17,23,Потанина 1,3,9,13,18,19,20,21,Янушкевича 21,23,Жургенова 22,24, ТОО \"Агрофирма Алматы-Семена\", ПКСК АЯН, [ИП],КСК Роза, [ИП],АО \"СПК Алматы\",ТОО Hisar Yapi\".",
-      "placeNormalized": "ул жургенова 31,нусупбекова 29/13,ашимбаева 15,17,потанина 20/4,ашимбаева 14,17,23,баишиева 12,22,джангельдина 10,11,13,15,17,23,потанина 1,3,9,13,18,19,20,21,янушкевича 21,23,жургенова 22,24, тоо агрофирма алматы семена, пкск аян,,кск роза,,ао спк алматы,тоо hisar yapi",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "7deeb684aecf",
-      "res": 6,
-      "date": "2026-12-17",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-6165",
-      "substations": [
-        "ТП-6165"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Кабилова д.58-101, ул.Погодина д.53-69,94,96, ул.Биембетова д.39-53, ул.Халиуллина д.44-55, ул.Щучинская д.19-32, [ИП] г.Алматы, ул.Халиуллина, д.34/90",
-      "placeNormalized": "ул кабилова д 58 101, ул погодина д 53 69,94,96, ул биембетова д 39 53, ул халиуллина д 44 55, ул щучинская д 19 32, г алматы, ул халиуллина, д 34/90",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "9e2b64c8771a",
-      "res": 6,
-      "date": "2026-12-17",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-6552 РУ-6/0,4кВ",
-      "substations": [
-        "ТП-6552"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Керей-Жәнібек хандар, д.27/1-27/11",
-      "placeNormalized": "ул керей жанибек хандар, д 27/1 27/11",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "ca6329de12aa",
-      "res": 6,
-      "date": "2026-12-17",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-6554 РУ-6/0,4кВ",
-      "substations": [
-        "ТП-6554"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "г. Алматы, ул. Казыбек би, д. 24А, пр. Достык, угол ул. Казыбек би, 12/24, пр. Достык, угол ул. Казыбек би, 12/24",
-      "placeNormalized": "г алматы, ул казыбек би, д 24а, пр достык, угол ул казыбек би, 12/24, пр достык, угол ул казыбек би, 12/24",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "9c36387e6cf3",
-      "res": 6,
-      "date": "2026-12-17",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-6011 РУ-0,4кВ",
-      "substations": [
-        "ТП-6011"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Орманова, д.17-115, 119, д.25 оф.1; АО \"Тартып\"; м-он Кок-Тобе, ул.Розы Баглановой, д.136; ул.Джабаева, д.136; ул.Есенберлина, д.189А-219; ул.Апорт, д.55-61; м-он Кок-Тобе, ул.Сагадат Нурмагамбетов, д.119",
-      "placeNormalized": "ул орманова, д 17 115, 119, д 25 оф 1; ао тартып; мкр кок тобе, ул розы баглановой, д 136; ул джабаева, д 136; ул есенберлина, д 189а 219; ул апорт, д 55 61; мкр кок тобе, ул сагадат нурмагамбетов, д 119",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "6fbef58c4fb8",
-      "res": 6,
-      "date": "2026-12-18",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-6320",
-      "substations": [
-        "ТП-6320"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул.Луганского, д.9-38, ул.Бегалина, д.124-174А, ул.Сатпаева, д.Луганского, ул.Коккинаки, д.5-35, ул. Радлова, д. 5А, ул.Горновосточная, д.2-34, [ИП], ТОО \"Альпинистская учебно-спортивная база \"ТАЛГАР\",АО \"Арселор Миттал Темиртау\", Г К Кыргызской Республики в Республики Казахстан,АО\"РТС Деко\",ГКП на ПХВ акимата города Алматы \"Алматы Қала Жарық\",Филиал УМГ АО \"Интергаз Центральная Азия\",ТОО \"Град Инвест ЛТД\",ПКСК \"САКТАР\",АО \"СПК \"Алматы\", ТОО \"Шитемір\",ТОО \"СОС Казахстан\"",
-      "placeNormalized": "ул луганского, д 9 38, ул бегалина, д 124 174а, ул сатпаева, д луганского, ул коккинаки, д 5 35, ул радлова, д 5а, ул горновосточная, д 2 34,, тоо альпинистская учебно спортивная база талгар,ао арселор миттал темиртау, г к кыргызской республики в республики казахстан,ао ртс деко,гкп на пхв акимата города алматы алматы кала жарык,филиал умг ао интергаз центральная азия,тоо град инвест лтд,пкск сактар,ао спк алматы, тоо шитемир,тоо сос казахстан",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "9f73cbd523de",
-      "res": 6,
-      "date": "2026-12-18",
+      "date": "2026-12-25",
       "timeFrom": "08:00",
       "timeTo": "17:00",
       "dispatchName": "ВЛ-0,4кВ ТП-6217",
@@ -1382,68 +1098,32 @@
       "repairTypeRaw": "устранение дефектов",
       "place": "г.Алматы, п.Юбилейный, ул.Омарова, д.43; с/т Монтажник, д.11-77; с/т Коктобе, д.УЧ1-219; с/т Вентиляционник, д.УЧ2-133; с/т \"Магистраль\", д.3-77; ПК \"Горный Гигант\", д.2013, 2051",
       "placeNormalized": "г алматы, п юбилейный, ул омарова, д 43; с/т монтажник, д 11 77; с/т коктобе, д уч1 219; с/т вентиляционник, д уч2 133; с/т магистраль, д 3 77; пк горный гигант, д 2013, 2051",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "f042180fc869",
-      "res": 6,
-      "date": "2026-12-18",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-6414 РУ-6/0,4кВ",
-      "substations": [
-        "ТП-6414"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "г.Алматы, ул.Керей-Жәнібек хандар, д.470, 470А, 470Б, 470В, 470Д, 470Е, 470/1-7",
-      "placeNormalized": "г алматы, ул керей жанибек хандар, д 470, 470а, 470б, 470в, 470д, 470е, 470/1 7",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "50efe76cee23",
-      "res": 6,
-      "date": "2026-12-19",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ТП-6204 РУ-10/0,4кВ",
-      "substations": [
-        "ТП-6204"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "пр.Абая, д.4 АО \"КИМЭП\"",
-      "placeNormalized": "пр абая, д 4 ао кимэп",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "e9d48726ad15",
+      "id": "3e586478a8e2",
       "res": 7,
-      "date": "2026-12-14",
+      "date": "2026-12-24",
       "timeFrom": "08:00",
       "timeTo": "17:00",
-      "dispatchName": "ТП-7553",
+      "dispatchName": "ТП-7573",
       "substations": [
-        "ТП-7553"
+        "ТП-7573"
       ],
       "repairType": "defect_elimination",
       "repairTypeRaw": "устранение дефектов",
-      "place": "мкр.9, д.28, д.29, д.30",
-      "placeNormalized": "мкр 9, д 28, д 29, д 30",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "place": "ул. Лазерева, д.13-43",
+      "placeNormalized": "ул лазерева, д 13 43",
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     },
     {
-      "id": "cc17277832bc",
+      "id": "36f98679d15b",
       "res": 7,
-      "date": "2026-12-14",
+      "date": "2026-12-25",
       "timeFrom": "08:00",
       "timeTo": "17:00",
       "dispatchName": "ВЛ-0,4кВ ТП-7401",
@@ -1454,45 +1134,9 @@
       "repairTypeRaw": "устранение дефектов",
       "place": "ул.Баршынкент,д.21-43,ул.Улагат д.23-54",
       "placeNormalized": "ул баршынкент,д 21 43, ул улагат д 23 54",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "2467794d76f8",
-      "res": 7,
-      "date": "2026-12-17",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-7410 ф-восток",
-      "substations": [
-        "ТП-7410"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "ул. Манат, д.1-15, ул. Садвакасова, д.1-52",
-      "placeNormalized": "ул манат, д 1 15, ул садвакасова, д 1 52",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
-    },
-    {
-      "id": "4f4951da1a4d",
-      "res": 7,
-      "date": "2026-12-18",
-      "timeFrom": "08:00",
-      "timeTo": "17:00",
-      "dispatchName": "ВЛ-0,4кВ ТП-7482 ф-юг",
-      "substations": [
-        "ТП-7482"
-      ],
-      "repairType": "defect_elimination",
-      "repairTypeRaw": "устранение дефектов",
-      "place": "мкр.дария, ул. 7-линия",
-      "placeNormalized": "мкр дария, ул 7 линия",
-      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5370-gorod-almaty-s-14-12-2026-goda-po-18-12-2026-goda",
-      "weekStart": "2026-12-14",
-      "weekEnd": "2026-12-18"
+      "sourceUrl": "https://www.azhk.kz/ru/spetsialnye-razdely/all-graphics/105-grafik-otklyuchenij/2020-god-2/5372-gorod-almaty-s-21-12-2026-goda-po-25-12-2026-goda",
+      "weekStart": "2026-12-21",
+      "weekEnd": "2026-12-25"
     }
   ]
 }
